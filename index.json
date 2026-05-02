@@ -1,0 +1,31 @@
+{
+  "version": "1",
+  "updated": "2026-05-02",
+  "skills": {
+    "response-mode":       { "path": "skills/core/response-mode.md",         "tags": ["core"] },
+    "file-skip-list":      { "path": "skills/core/file-skip-list.md",        "tags": ["core"] },
+    "context-budget":      { "path": "skills/core/context-budget.md",        "tags": ["core"] },
+    "codebase-map":        { "path": "skills/core/codebase-map.md",          "tags": ["core"] },
+    "debug-playbook":      { "path": "skills/core/debug-playbook.md",        "tags": ["core"] },
+    "pattern-library":     { "path": "skills/core/pattern-library.md",       "tags": ["core"] },
+    "placement-guide":     { "path": "skills/core/placement-guide.md",       "tags": ["core"] },
+    "conventions":         { "path": "skills/core/conventions.md",           "tags": ["core"] },
+    "decision-cache":      { "path": "skills/core/decision-cache.md",        "tags": ["core"] },
+
+    "typescript-patterns": { "path": "skills/language/typescript-patterns.md", "tags": ["language", "JS/TS"] },
+    "python-patterns":     { "path": "skills/language/python-patterns.md",   "tags": ["language", "Python"] },
+    "go-idioms":           { "path": "skills/language/go-idioms.md",         "tags": ["language", "Go"] },
+    "rust-ownership":      { "path": "skills/language/rust-ownership.md",    "tags": ["language", "Rust"] },
+
+    "nextjs-conventions":  { "path": "skills/framework/nextjs-conventions.md",  "tags": ["framework", "Next.js", "JS/TS"] },
+    "fastapi-conventions": { "path": "skills/framework/fastapi-conventions.md", "tags": ["framework", "FastAPI", "Python"] },
+    "express-patterns":    { "path": "skills/framework/express-patterns.md",    "tags": ["framework", "Express", "JS/TS"] },
+
+    "database-migrations": { "path": "skills/data/database-migrations.md",  "tags": ["data"] },
+
+    "test-patterns":       { "path": "skills/testing/test-patterns.md",      "tags": ["testing"] },
+
+    "task-continuity":     { "path": "skills/pain/task-continuity.md",       "tags": ["pain"] },
+    "debug-accelerator":   { "path": "skills/pain/debug-accelerator.md",     "tags": ["pain"] }
+  }
+}
